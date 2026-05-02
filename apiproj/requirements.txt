@@ -1,0 +1,10 @@
+djangorestframework
+psycopg>=3.1
+Pillow
+django-celery-results
+django-celery-beat
+celery
+redis
+
+#auth
+djangorestframework-simplejwt
